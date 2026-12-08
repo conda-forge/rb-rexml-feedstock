@@ -1,5 +1,5 @@
 {% set name = "rexml" %}
-{% set version = "3.4.4" %}
+{% set version = "3.4.6" %}
 
 package:
   name: rb-{{ name|lower }}
@@ -7,7 +7,7 @@ package:
 
 source:
   - url: https://rubygems.org/downloads/{{ name }}-{{ version }}.gem
-    sha256: 19e0a2c3425dfbf2d4fc1189747bdb2f849b6c5e74180401b15734bc97b5d142
+    sha256: 258473526af7df4e357fab235c778de0eec86c8914ca6e3ea494a72295c48a10
 
 build:
   noarch: generic
